@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Catalog – Demo</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>AI E‑commerce Catalog</h1>
+    <p class="subtitle">Demo: Smart Natural‑Language Search + Basic Filters</p>
+  </header>
+
+  <section class="controls">
+    <div class="search-box">
+      <input id="nlq" type="text" placeholder='Try: "running shoes under $100 with good reviews"' />
+      <button id="searchBtn">Search</button>
+      <button id="clearBtn" class="ghost">Clear</button>
+    </div>
+    <div class="filters">
+      <label>
+        Category
+        <select id="categoryFilter">
+          <option value="">All</option>
+        </select>
+      </label>
+      <label>
+        Min Price
+        <input id="minPrice" type="number" min="0" step="0.01" placeholder="0" />
+      </label>
+      <label>
+        Max Price
+        <input id="maxPrice" type="number" min="0" step="0.01" placeholder="9999" />
+      </label>
+      <label>
+        Min Rating
+        <input id="minRating" type="number" min="0" max="5" step="0.1" placeholder="0" />
+      </label>
+      <button id="applyFilters">Apply</button>
+    </div>
+  </section>
+
+  <main>
+    <div id="resultsMeta" class="meta"></div>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <footer>
+    <small>Made for the AI Developer Test • Vanilla JS only</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

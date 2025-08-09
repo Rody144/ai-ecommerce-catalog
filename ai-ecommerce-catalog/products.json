@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "SprintRun 3000 Running Shoes",
+    "price": 89.99,
+    "category": "Shoes",
+    "rating": 4.5,
+    "description": "Lightweight running shoes with breathable mesh and cushioned sole."
+  },
+  {
+    "id": 2,
+    "name": "TrailMaster Hiker Boots",
+    "price": 129.0,
+    "category": "Shoes",
+    "rating": 4.2,
+    "description": "Durable boots for hiking with water-resistant leather and deep treads."
+  },
+  {
+    "id": 3,
+    "name": "AeroPods Wireless Earbuds",
+    "price": 59.5,
+    "category": "Electronics",
+    "rating": 4.1,
+    "description": "True wireless earbuds with long battery life and clear bass."
+  },
+  {
+    "id": 4,
+    "name": "ZenBlend Coffee Maker",
+    "price": 79.0,
+    "category": "Home",
+    "rating": 4.4,
+    "description": "Programmable drip coffee maker with reusable filter and auto-shutoff."
+  },
+  {
+    "id": 5,
+    "name": "FlexiMat Yoga Mat",
+    "price": 24.99,
+    "category": "Fitness",
+    "rating": 4.0,
+    "description": "Non-slip yoga mat with 6mm cushioning, ideal for home workouts."
+  },
+  {
+    "id": 6,
+    "name": "NimbusSmart Watch S",
+    "price": 199.99,
+    "category": "Electronics",
+    "rating": 4.6,
+    "description": "Fitness tracking smartwatch with GPS, heart-rate and sleep monitor."
+  },
+  {
+    "id": 7,
+    "name": "UrbanLite Backpack 20L",
+    "price": 35.0,
+    "category": "Outdoors",
+    "rating": 4.3,
+    "description": "Compact daypack with laptop sleeve and water bottle pockets."
+  },
+  {
+    "id": 8,
+    "name": "PureSound Bluetooth Speaker",
+    "price": 45.0,
+    "category": "Electronics",
+    "rating": 3.9,
+    "description": "Portable speaker with rich sound and 12-hour battery life."
+  },
+  {
+    "id": 9,
+    "name": "ComfyCotton Crew T-Shirt",
+    "price": 14.99,
+    "category": "Fashion",
+    "rating": 4.2,
+    "description": "Soft cotton tee available in multiple colors and sizes."
+  },
+  {
+    "id": 10,
+    "name": "ProChef Nonstick Pan 28cm",
+    "price": 39.99,
+    "category": "Home",
+    "rating": 4.5,
+    "description": "Even-heat nonstick frying pan safe for all stovetops."
+  },
+  {
+    "id": 11,
+    "name": "PowerLift Adjustable Dumbbells (Pair)",
+    "price": 159.0,
+    "category": "Fitness",
+    "rating": 4.7,
+    "description": "Space-saving weights adjustable from 5 to 40 lbs."
+  },
+  {
+    "id": 12,
+    "name": "“Get Moving” Fitness Guide (eBook)",
+    "price": 9.99,
+    "category": "Books",
+    "rating": 4.1,
+    "description": "Beginner-friendly workouts and nutrition tips to get started."
+  }
+]
